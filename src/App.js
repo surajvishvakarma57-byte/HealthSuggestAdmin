@@ -90,8 +90,8 @@ function Bar({ data, lk, vk, color = B }) {
 
 // ══════════════ LOGIN GATE ══════════════
 // Default credentials — change these to your own
-const ADMIN_EMAIL = "admin@policydoctor.ai";
-const ADMIN_PASSWORD = "admin123";
+const ADMIN_EMAIL = "admin@gmail.com";
+const ADMIN_PASSWORD = "admin@123";
 
 function AdminLogin({ onLogin }) {
   const [email, setEmail] = useState("");
